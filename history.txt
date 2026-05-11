@@ -1,0 +1,57 @@
+    1  mkdir git_intro~
+    2  cd git_intro
+    3  cp /c/Users/andre/Downloads/Linux_photo.png
+    4  cp /c/Users/andre/Downloads/Linux_photo.png .
+    5  git init
+    6  git add Linux_photo.png
+    7  git commit -m "Added photo"
+    8  git config --global user.email "andrejbobrekovic@gmail.com"
+    9  git config --global user.name "Andre"
+   10  git commit -m "Added photo"
+   11  git branch -M main
+   12  git remote add origin https://github.com/arondet/git_intro.git
+   13  git push -u origin main
+   14  git push -u origin main
+   15  git status
+   16  git log --oneline
+   17  mkdir git-branch
+   18  cd git-branch
+   19  git init
+   20  git checkout -b gitignore
+   21  cat > .gitignore << 'EOF'
+   22  *.log
+   23  *.tmp
+   24  *.swp
+   25  .DS_Store
+   26  node_modules/
+   27  __pycache__/
+   28  *.pyc
+   29  .env
+   30  EOF
+   31  git add .gitignore
+   32  git commit -m "Added .gitignore"
+   33  git branch -M main
+   34  git remote add origin https://github.com/arondet/git-branch.git
+   35  git push -u origin gitignore
+   36  git checkout -b gitignore
+   37  git push -u origin gitignore
+   38  git branch
+   39  vi .gitignore
+   40  git add .gitignore
+   41  git commit -m "Updated .gitignore"
+   42  git push origin gitignore
+   43  git clone https://github.com/arondet/wh_linux_12.git
+   44  cd wh_linux_12
+   45  git checkout -b feature
+   46  echo "## My Project" > README.md
+   47  echo "Some changes in feature branch" >> README.md
+   48  echo "*.log" >> .gitignore
+   49  git add README.md .gitignore
+   50  git commit -m "Updated README and gitignore in feature branch"
+   51  git push -u origin feature
+   52  git commit --amend -m "Updated README and gitignore in feature branch ammend"
+   53  git push --force origin feature
+   54  git checkout main
+   55  git merge feature
+   56  git push origin main
+   57  history > history.txt
